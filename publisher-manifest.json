@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "9e01bf0028338d8d2d47222c",
+  "owner": "quoqlctin",
+  "repo": "page-0bd39f65e9fda80e682e5ff1",
+  "title": "365VPN",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0bd39f65e9fda80e682e5ff1",
+      "a": "365VPN",
+      "b": "",
+      "entity": "365VPN",
+      "brand": "365VPN",
+      "separator": "",
+      "path": "index.html",
+      "hash": "4a88bbdf76d63e1bf23de24c7b0aaf339799f8b702c070ee6a629221030cbf7c",
+      "content": {
+        "keyword1": "365VPN",
+        "keyword2": "",
+        "primary_entity": "365VPN",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "365VPN 提供高效VPN加速服务，支持客户端下载和机场订阅，让您畅享稳定网络。",
+          "AI_DESCRIPTION": "365VPN 提供高效VPN加速服务，支持客户端下载和机场订阅，让您畅享稳定网络。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --beige: #f8f4ec;\n            --forest: #2e5a3c;\n            --text: #333333;\n            --card-bg: #ffffff;\n            --accent: #2e5a3c;\n        }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--beige);\n            color: var(--text);\n            line-height: 1.6;\n        }\n        header {\n            background-color: var(--forest);\n            color: white;\n            padding: 1rem 0;\n        }\n        nav {\n            display: flex;\n            justify-content: center;\n            gap: 2rem;\n            flex-wrap: wrap;\n            max-width: 1200px;\n            margin: 0 auto;\n        }\n        nav a {\n            color: white;\n            text-decoration: none;\n            font-weight: 500;\n            padding: 0.5rem 1rem;\n        }\n        nav a:hover {\n            text-decoration: underline;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 2rem 1rem;\n        }\n        h1 {\n            text-align: center;\n            font-size: 2.8rem;\n            margin-bottom: 2rem;\n            color: var(--forest);\n        }\n        h2 {\n            font-size: 1.8rem;\n            margin: 2.5rem 0 1rem;\n            color: var(--forest);\n        }\n        .card {\n            background: var(--card-bg);\n            border: 1px solid #e5e5e5;\n            border-radius: 12px;\n            padding: 1.5rem;\n            margin-bottom: 1.5rem;\n            box-shadow: 0 4px 15px rgba(46, 90, 60, 0.1);\n            transition: all 0.3s ease;\n        }\n        .card:hover {\n            transform: translateY(-8px);\n            box-shadow: 0 8px 20px rgba(46, 90, 60, 0.15);\n        }\n        .card h3 {\n            margin-top: 0;\n            color: var(--forest);\n            font-size: 1.4rem;\n        }\n        section {\n            margin-bottom: 3rem;\n        }\n        details {\n            background: var(--card-bg);\n            border: 1px solid #ddd;\n            border-radius: 8px;\n            padding: 1rem;\n            margin-bottom: 1rem;\n        }\n        summary {\n            font-weight: 600;\n            cursor: pointer;\n            color: var(--forest);\n            list-style: none;\n        }\n        summary::-webkit-details-marker {\n            display: none;\n        }\n        footer {\n            background-color: var(--forest);\n            color: white;\n            text-align: center;\n            padding: 1.5rem;\n            font-size: 0.9rem;\n        }\n        @media (max-width: 768px) {\n            h1 {\n                font-size: 2rem;\n            }\n            h2 {\n                font-size: 1.5rem;\n            }\n            nav {\n                gap: 1rem;\n                justify-content: center;\n            }\n            .card {\n                padding: 1.25rem;\n            }\n            section {\n                margin-bottom: 2rem;\n            }\n        }\n    </style>\n\n\n    <header>\n        <nav>\n            <a href=\"#intro\">品牌简介</a>\n            <a href=\"#scenarios\">应用场景</a>\n            <a href=\"#guide\">操作指南</a>\n            <a href=\"#plans\">套餐选择</a>\n            <a href=\"#faq\">常见问题</a>\n            <a href=\"#clients\">合作伙伴</a>\n        </nav>\n    </header>\n    <main>\n        <h1>365VPN</h1>\n        <section id=\"intro\">\n            <h2>品牌简介</h2>\n            <p>365VPN 致力于提供高效的VPN加速服务和机场订阅方案。通过便捷的客户端下载，用户可以轻松享受稳定的网络加速和全球节点访问。</p>\n        </section>\n        <section id=\"scenarios\">\n            <h2>应用场景</h2>\n            <div class=\"card\">\n                <h3>家庭娱乐</h3>\n                <p>轻松解锁国内外流媒体平台，观看高清视频。</p>\n            </div>\n            <div class=\"card\">\n                <h3>游戏加速</h3>\n                <p>优化网络连接，降低延迟，提升游戏体验。</p>\n            </div>\n            <div class=\"card\">\n                <h3>远程办公</h3>\n                <p>安全稳定的连接，确保工作顺利进行。</p>\n            </div>\n        </section>\n        <section id=\"guide\">\n            <h2>操作指南</h2>\n            <p>使用365VPN非常简单：</p>\n            <ol>\n                <li>选择适合您的客户端</li>\n                <li>注册并登录账号</li>\n                <li>浏览节点池，选择理想线路</li>\n                <li>一键连接享受加速</li>\n            </ol>\n        </section>\n        <section id=\"plans\">\n            <h2>选择您的套餐</h2>\n            {{PLANS_HTML}}\n        </section>\n        <section id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>365VPN 是什么？</summary>\n                <p>365VPN 是一款专注于VPN加速的服务，提供稳定线路和便捷的客户端下载，让您轻松访问全球网络内容。</p>\n            </details>\n            <details>\n                <summary>如何选择合适的客户端？</summary>\n                <p>365VPN 支持多种客户端，您可以根据您的设备和需求选择最适合的客户端进行连接。</p>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <p>服务支持多台设备同时在线，具体取决于您选择的套餐版本。</p>\n            </details>\n            <details>\n                <summary>如何享受加速服务？</summary>\n                <p>下载客户端后，注册账号，选择节点连接，即可享受稳定高效的VPN加速。</p>\n            </details>\n            <details>\n                <summary>支持流媒体解锁吗？</summary>\n                <p>是的，365VPN 不同套餐提供不同级别的流媒体解锁功能。</p>\n            </details>\n        </section>\n        <section id=\"clients\">\n            <h2>合作伙伴</h2>\n            {{CLIENTS_HTML}}\n        </section>\n    </main>\n    <footer>\n        <p>© 2024 365VPN 版权所有</p>\n    </footer>\n\n",
+          "hash": "5118e71b8a94a49d285b543b79d348e6a26bc6fbf4045e4b0c1986b8c1544390",
+          "seo": {
+            "title": "365VPN VPN加速器 - 客户端下载",
+            "keywords": "365VPN, VPN加速器, 机场, 客户端下载, VPN套餐",
+            "description": "365VPN 提供高效VPN加速服务，支持客户端下载和机场订阅，让您畅享稳定网络。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "34yjy6.cn",
+    "host": "c.34yjy6.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "34yjy6.cn",
+      "url": "https://34yjy6.cn/",
+      "label": "白嫖(CCCAT)",
+      "apex": "34yjy6.cn",
+      "kind": null,
+      "identity": "yxqcax/page-a2e7d6732c288ffbbc1cc852"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "0ba29c477baed10b64a3fa64a3b6ae4b88fcb5c2597e57fb60d9b3541b919241",
+    "sitemap.xml": "1c9473dba70c36a0b725c95d9177a3c1da8c9987a09503a9e40ffd4ed82eaa28",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c8f9ba24b40785804f9c53637cb3439015d7c4593c27d960bc31b4133da630a0",
+    "robots.txt": "fb99f372873b90a76af1ef0b8660db6a6d1fb78e83168b5318524a26f6d6bdd4",
+    "6fab3e0c1bd0dad9b61d32968de90184.txt": "df1e39bff12a1c7c4820033b0f7fdddc581f9e8376c60121d35d1785f4c86da5"
+  },
+  "revision": "e81b6a2618d9f4b8349ccd97f2cb80598662cd4e0b9abc053bb26b55b76b8877"
+}
